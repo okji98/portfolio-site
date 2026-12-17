@@ -7,6 +7,7 @@ import "@fontsource/ibm-plex-sans-kr/700.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "./globals.css";
+import VisitTracker from "@/components/VisitTracker";
 
 export const metadata: Metadata = {
   title: "옥현우 · Java Backend Developer",
@@ -16,7 +17,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="ko">
-      <body>{children}</body>
+      <body>
+        {children}
+        <VisitTracker />
+      </body>
     </html>
   );
 }
